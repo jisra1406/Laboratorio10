@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carteles UCR</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Slots: title-main, title-sub, message-text, message-strong -->
+      <poster-left image="./src/assets/persona.png">
+        <span slot="title-main">LA SEDE</span>
+        <span slot="title-sub">TE ACOMPAÑA</span>
+        <span slot="message-text">El respeto no se negocia</span>
+        <strong slot="message-strong">¡Pará ya de acosar!</strong>
+      </poster-left>
+
+      <!-- Slots: footer, items (múltiples con slot="item") -->
+      <sign-right>
+        <span slot="footer">UCR</span>
+        <li slot="item">Aulas 5, 6, 7 <span>➜</span></li>
+        <li slot="item">Apoyo Informático <span>➜</span></li>
+        <li slot="item">Servidores <span>➜</span></li>
+        <li slot="item">Laboratorio 1 y 2 <span>➜</span></li>
+        <li slot="item">Coordinación Informática Empresarial <span>➜</span></li>
+      </sign-right>
+    </div>
+  </body>
+</html>

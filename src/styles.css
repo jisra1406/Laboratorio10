@@ -1,0 +1,38 @@
+/* ── Variables CSS globales ─────────────────────────────────────────────── */
+/* Aquí defines los valores por defecto; puedes sobreescribirlos en cualquier
+   selector o directamente en el <style> del HTML. Ver README para más detalles. */
+:root {
+  /* PosterLeft */
+  --poster-bg: #f4c542;
+  --poster-title-main-bg: #2ec4c7;
+  --poster-title-main-color: white;
+  --poster-title-sub-bg: #7b2cbf;
+  --poster-title-sub-color: white;
+  --poster-message-color: #6a0dad;
+
+  /* SignRight */
+  --sign-bg-top: #0d3b66;
+  --sign-bg-bottom: #0a2a4a;
+  --sign-item-hover-bg: #1a5fa0;
+  --sign-border-color: rgba(255, 255, 255, 0.3);
+  --sign-footer-bg: #e5e5e5;
+  --sign-footer-color: #0d3b66;
+}
+
+/* ── Reset y layout ─────────────────────────────────────────────────────── */
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  perspective: 1000px;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+poster-left,
+sign-right {
+  width: 50%;
+  display: block;
+}
